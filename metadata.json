@@ -1,0 +1,7 @@
+{
+  "name": "Copy of JARVIS",
+  "description": "A powerful AI assistant powered by Own LLM, featuring a clean, responsive interface inspired by modern chat applications.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
